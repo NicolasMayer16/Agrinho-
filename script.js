@@ -1,48 +1,63 @@
-// Scroll suave
+/* Configurações Ge// Aguarda o carregamento do documento
+document.addEventListener("DOMContentLoaded", () => {
+    
+    // 1. Rolagem Suave para os Links da Navegação
+    const links = document.querySelectorAll("nav ul li a, .btn");
 
-document.querySelectorAll('a[href^="#"]').forEach(link => {
-
-  link.addEventListener("click", function(e) {
-
-    e.preventDefault();
-
-    const section = document.querySelector(this.getAttribute("href"));
-
-    section.scrollIntoView({
-      behavior: "smooth"
-    });
-
-  });
-
-});
-
-
-// Animação ao rolar
-
-const cards = document.querySelectorAll(".card");
-const timelineItems = document.querySelectorAll(".timeline-item");
-
-const observer = new IntersectionObserver(entries => {
-
-  entries.forEach(entry => {
-
-    if(entry.isIntersecting){
-
-      entry.target.style.opacity = "1";
-      entry.target.style.transform = "translateY(0)";
-
+    for (const link of links) {
+        link.addEventListener("click", clickHandler);
     }
 
-  });
+    function clickHandler(e) {
+        e.preventDefault();
+        const href = this.getAttribute("href");
+        const offsetTop = document.querySelector(href).offsetTop;
 
-});
+        scroll({
+            top: offsetTop - 80, // Desconto da altura do menu fixo
+            behavior: "smooth"
+        });
+    }
 
-[...cards, ...timelineItems].forEach(item => {
+    // 2. Animação de Surgimento (Fade-in) dos Itens da Linha do Tempo
+    const timelineItems = document.querySelectorAll(".timeline-item");
 
-  item.style.opacity = "0";
-  item.style.transform = "translateY(50px)";
-  item.style.transition = "1s";
+    const itemInView = (el, dividend = 1) => {
+        const elementTop = el.getBoundingClientRect().top;
+        return (
+            elementTop <= (window.innerHeight || document.documentElement.clientHeight) / dividend
+        );
+    };
 
-  observer.observe(item);
+    const displayScrollElement = (element) => {
+        element.style.opacity = 1;
+        element.style.transform = "translateY(0)";
+    };
 
-});
+    const hideScrollElement = (element) => {
+        element.style.opacity = 0;
+        element.style.transform = "translateY(40px)";
+        element.style.transition = "all 0.6s ease-out";
+    };
+
+    const handleLevelAnimation = () => {
+        timelineItems.forEach((el) => {
+            if (itemInView(el, 1.1)) {
+                displayScrollElement(el);
+            } else {
+                hideScrollElement(el);
+            }
+        });
+    };
+
+    // Inicializa escondendo os elementos para a animação rodar
+    timelineItems.forEach((el) => hideScrollElement(el));
+
+    // Executa ao rolar a página
+    window.addEventListener("scroll", () => {
+        handleLevelAnimation();
+    });
+    
+    // Executa uma vez no início caso o usuário já comece no meio da página
+    handleLevelAnimation();
+});rais e Cores */
