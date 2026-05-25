@@ -1,146 +1,285 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Agrinho - Agroforte, Futuro Sustentável</title>
+
+    <title>Agrinho 2026 - Ciclo da Erva-Mate</title>
+
     <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+
+    <!-- Fonte -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
 </head>
+
 <body>
 
+    <!-- MENU -->
     <header>
-        <div class="container navbar">
+        <nav class="navbar">
+
             <div class="logo">
-                <i class="fa-solid fa-leaf"></i> <span>Agrinho 2026</span>
+                🌱 AGRINHO 2026
             </div>
-            <nav>
-                <ul>
-                    <li><a href="#inicio">Início</a></li>
-                    <li><a href="#historia">Origem</a></li>
-                    <li><a href="#ciclo">Ciclo da Erva-Mate</a></li>
-                    <li><a href="#sustentabilidade">Sustentabilidade</a></li>
-                </ul>
-            </nav>
-        </div>
+
+            <ul class="menu">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#historia">História</a></li>
+                <li><a href="#ciclo">Ciclo</a></li>
+                <li><a href="#beneficios">Benefícios</a></li>
+                <li><a href="#sustentabilidade">Sustentabilidade</a></li>
+            </ul>
+
+        </nav>
     </header>
 
-    <section id="inicio" class="hero">
+    <!-- HERO -->
+    <section class="hero" id="inicio">
+
+        <div class="overlay"></div>
+
         <div class="hero-content">
-            <h1>Agroforte, Futuro Sustentável</h1>
-            <h2>Equilíbrio entre Produção e Meio Ambiente</h2>
-            <p class="subtitle">O Ciclo da Erva-Mate: Tradição e Conservação</p>
-            <a href="#ciclo" class="btn">Explorar o Ciclo</a>
+
+            <h1>
+                Agroforte, Futuro Sustentável
+            </h1>
+
+            <h2>
+                Equilíbrio entre produção e meio ambiente
+            </h2>
+
+            <p>
+                🌿 Subtítulo: Ciclo da Erva-Mate
+            </p>
+
+            <button id="btnSaibaMais">
+                Explorar Projeto
+            </button>
+
         </div>
+
     </section>
 
-    <section id="historia" class="container section">
-        <div class="section-title">
-            <h2>A Origem e a Força do Ouro Verde</h2>
-            <p>Como a erva-mate moldou nossa história e se tornou símbolo de equilíbrio ambiental.</p>
+    <!-- HISTÓRIA -->
+    <section class="container" id="historia">
+
+        <div class="titulo-section">
+            <h2>🌿 História da Erva-Mate</h2>
         </div>
-        
-        <div class="grid-2">
-            <div class="card-text">
-                <h3>O Surgimento do Consumo</h3>
-                <p>A *Ilex paraguariensis*, popularmente conhecida como **Erva-Mate**, tem suas origens profundamente ligadas à cultura dos povos indígenas Guarani e Kaingang, muito antes da chegada dos colonizadores europeus. Para os nativos, a árvore era um presente sagrado dos deuses, utilizada como bebida revigorante, medicinal e em rituais.</p>
-                <p>Com a colonização, os jesuítas e espanhóis perceberam o valor comercial e social da planta. O hábito cruzou fronteiras, transformando a erva-mate na base econômica de províncias inteiras no Sul do Brasil, Paraguai e Argentina.</p>
+
+        <div class="conteudo-grid">
+
+            <div class="texto">
+
+                <p>
+                    A erva-mate é uma planta nativa da América do Sul,
+                    muito presente no Brasil, Argentina, Paraguai e Uruguai.
+                    Seu nome científico é <strong>Ilex paraguariensis</strong>.
+                </p>
+
+                <p>
+                    Os povos indígenas guaranis foram os primeiros a utilizar
+                    a erva-mate. Eles acreditavam que a planta possuía poderes
+                    energéticos e medicinais.
+                </p>
+
+                <p>
+                    Com o passar do tempo, a erva-mate tornou-se um símbolo
+                    cultural do sul do Brasil, especialmente no Paraná,
+                    Santa Catarina e Rio Grande do Sul.
+                </p>
+
+                <p>
+                    Hoje, além de fazer parte da cultura regional,
+                    a erva-mate também movimenta a economia e gera empregos
+                    no campo.
+                </p>
+
             </div>
-            <div class="card-text highlighted">
-                <h3>O Agroforte e o Agrinho</h3>
-                <p>O Programa Agrinho traz à tona a erva-mate como o exemplo perfeito do **Agroforte**. Por ser uma planta nativa da Mata Atlântica, o seu cultivo ideal acontece sob a sombra de outras árvores nativas (sistema sombreado).</p>
-                <blockquote>
-                    "Produzir erva-mate de forma correta significa preservar a floresta em pé, gerando renda para o produtor e oxigênio para o planeta."
-                </blockquote>
+
+            <div class="imagem">
+
+                <!-- IMAGEM VISÍVEL DA ERVA-MATE -->
+                <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Yerba_mate.jpg"
+                    alt="Imagem da Erva-Mate">
+
             </div>
+
         </div>
+
     </section>
 
-    <section id="ciclo" class="bg-light section">
-        <div class="container">
-            <div class="section-title">
-                <h2>O Ciclo Detalhado da Erva-Mate</h2>
-                <p>Do campo à cuia: conheça as etapas que unem tecnologia, respeito ao tempo da natureza e sustentabilidade.</p>
-            </div>
+    <!-- CICLO -->
+    <section class="container verde" id="ciclo">
 
-            <div class="timeline">
-                
-                <div class="timeline-item">
-                    <div class="timeline-icon"><i class="fa-solid fa-seedling"></i></div>
-                    <div class="timeline-content">
-                        <h3>1. Produção de Mudas e Plantio</h3>
-                        <p>Tudo começa com a seleção de sementes de matrizes nativas saudáveis. As mudas passam cerca de 6 a 12 meses em viveiros protegidos. O plantio no campo é feito preferencialmente em sistemas agroflorestais, mantendo a biodiversidade local.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-icon"><i class="fa-solid fa-tree"></i></div>
-                    <div class="timeline-content">
-                        <h3>2. Crescimento e Manejo Sustentável</h3>
-                        <p>A árvore leva de 3 a 5 anos para estar pronta para a primeira colheita (poda de formação). Durante esse tempo, o manejo não utiliza defensivos químicos agressivos, aproveitando o equilíbrio ecológico para o controle de pragas.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-icon"><i class="fa-solid fa-scissors"></i></div>
-                    <div class="timeline-content">
-                        <h3>3. A Colheita (Poda)</h3>
-                        <p>Feita manualmente de forma seletiva para não danificar a planta. Retiram-se os ramos maduros, deixando folhas suficientes para a recuperação da árvore. A colheita em uma mesma planta respeita um ciclo de descanso de 18 a 24 meses.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-icon"><i class="fa-solid fa-fire"></i></div>
-                    <div class="timeline-content">
-                        <h3>4. Sapéco e Secagem rápido</h3>
-                        <p>Em até 24 horas após a colheita, os ramos passam pelo **Sapéco**: uma rápida passagem por labaredas de fogo para inativar enzimas, impedindo que a folha escureça e perca suas propriedades. Logo após, vai para o secador rotativo.</p>
-                    </div>
-                </div>
-
-                <div class="timeline-item">
-                    <div class="timeline-icon"><i class="fa-solid fa-gears"></i></div>
-                    <div class="timeline-content">
-                        <h3>5. Cancheamento e Moagem</h3>
-                        <p>As folhas secas são trituradas grosseiramente em um processo chamado *cancheamento*. Nesta fase, a erva pode descansar para maturação (melhorando o sabor) e depois é enviada aos moinhos, onde adquire a granulometria ideal para o consumo.</p>
-                    </div>
-                </div>
-
-            </div>
+        <div class="titulo-section">
+            <h2>♻️ Ciclo da Erva-Mate</h2>
         </div>
+
+        <!-- IMAGEM GRANDE -->
+        <div class="imagem-ciclo">
+
+            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/36/Ilex_paraguariensis_-_Koehler%E2%80%93s_Medizinal-Pflanzen-076.jpg/800px-Ilex_paraguariensis_-_Koehler%E2%80%93s_Medizinal-Pflanzen-076.jpg"
+                alt="Ciclo da Erva-Mate">
+
+        </div>
+
+        <div class="cards">
+
+            <div class="card">
+                <span>1</span>
+                <h3>Plantio</h3>
+
+                <p>
+                    O cultivo começa com sementes plantadas em viveiros.
+                    As mudas precisam de sombra, água e solo fértil.
+                </p>
+            </div>
+
+            <div class="card">
+                <span>2</span>
+                <h3>Crescimento</h3>
+
+                <p>
+                    A erva-mate cresce lentamente e precisa de cuidados
+                    ambientais para manter sua qualidade.
+                </p>
+            </div>
+
+            <div class="card">
+                <span>3</span>
+                <h3>Colheita</h3>
+
+                <p>
+                    A colheita ocorre sem destruir a planta,
+                    permitindo novos ciclos produtivos.
+                </p>
+            </div>
+
+            <div class="card">
+                <span>4</span>
+                <h3>Sapeco</h3>
+
+                <p>
+                    Processo onde as folhas recebem calor intenso
+                    para evitar fermentação.
+                </p>
+            </div>
+
+            <div class="card">
+                <span>5</span>
+                <h3>Secagem</h3>
+
+                <p>
+                    Remove a umidade das folhas e ajuda
+                    na conservação da erva.
+                </p>
+            </div>
+
+            <div class="card">
+                <span>6</span>
+                <h3>Moagem</h3>
+
+                <p>
+                    As folhas secas são trituradas até virar
+                    a erva pronta para consumo.
+                </p>
+            </div>
+
+        </div>
+
     </section>
 
-    <section id="sustentabilidade" class="container section">
-        <div class="section-title">
-            <h2>O Equilíbrio Perfeito</h2>
-            <p>Por que a erva-mate representa o futuro sustentável do campo?</p>
+    <!-- BENEFÍCIOS -->
+    <section class="container" id="beneficios">
+
+        <div class="titulo-section">
+            <h2>💚 Benefícios da Erva-Mate</h2>
         </div>
 
-        <div class="features">
-            <div class="feature-box">
-                <i class="fa-solid fa-cloud-sun-rain"></i>
-                <h3>Crédito de Carbono</h3>
-                <p>Os ervais sombreados atuam como sumidouros de carbono, ajudando a mitigar os impactos do aquecimento global.</p>
+        <div class="beneficios-grid">
+
+            <div class="beneficio-box">
+                ⚡ Energia natural
             </div>
-            <div class="feature-box">
-                <i class="fa-solid fa-faucet-drip"></i>
-                <h3>Conservação do Solo e Água</h3>
-                <p>As raízes da erva-mate e das árvores nativas associadas evitam a erosão e protegem os lençóis freáticos.</p>
+
+            <div class="beneficio-box">
+                🧠 Melhora da concentração
             </div>
-            <div class="feature-box">
-                <i class="fa-solid fa-people-roof"></i>
-                <h3>Fixação do Homem no Campo</h3>
-                <p>Gera emprego e renda justa para a agricultura familiar, valorizando o conhecimento tradicional.</p>
+
+            <div class="beneficio-box">
+                ❤️ Rica em antioxidantes
             </div>
+
+            <div class="beneficio-box">
+                🌿 Fonte de vitaminas
+            </div>
+
+            <div class="beneficio-box">
+                💪 Fortalece o organismo
+            </div>
+
+            <div class="beneficio-box">
+                🌎 Produção sustentável
+            </div>
+
         </div>
+
     </section>
 
+    <!-- SUSTENTABILIDADE -->
+    <section class="container verde" id="sustentabilidade">
+
+        <div class="titulo-section">
+            <h2>🌎 Sustentabilidade</h2>
+        </div>
+
+        <p>
+            A produção sustentável da erva-mate busca preservar
+            a natureza enquanto mantém a produção agrícola.
+        </p>
+
+        <p>
+            Muitas plantações utilizam sistemas agroflorestais,
+            preservando árvores nativas e protegendo os animais.
+        </p>
+
+        <p>
+            Esse equilíbrio entre agricultura e meio ambiente
+            garante um futuro mais sustentável para todos.
+        </p>
+
+        <div class="frase">
+
+            <h3>
+                “Produzir respeitando a natureza é garantir
+                um futuro melhor para as próximas gerações.”
+            </h3>
+
+        </div>
+
+    </section>
+
+    <!-- RODAPÉ -->
     <footer>
-        <div class="container text-center">
-            <p>&copy; 2026 Projeto Agrinho - Agroforte, Futuro Sustentável.</p>
-            <p class="small">Desenvolvido para fins educativos - Foco no Equilíbrio entre Produção e Meio Ambiente.</p>
-        </div>
+
+        <p>
+            🌱 Projeto Agrinho 2026
+        </p>
+
+        <p>
+            Agroforte, Futuro Sustentável
+        </p>
+
     </footer>
 
-    <script href="script.js"></script>
+    <script src="script.js"></script>
+
 </body>
+
 </html>
